@@ -8,7 +8,7 @@
 Building practical AI systems, intelligent automation pipelines, computer-vision applications, and scalable software products.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-chamatkar-214182296)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel)](https://website-ochre-nine-12.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel)](https://portfolio-eta-beryl-g3ndlz2r4j.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:123himanshuchamatkar@gmail.com)
 
 </div>
@@ -256,7 +256,7 @@ Co-authored six additional IEEE conference papers (2025–2026), covering:
 
 - **LinkedIn:** [linkedin.com/in/himanshu-chamatkar-214182296](https://www.linkedin.com/in/himanshu-chamatkar-214182296)
 - **Email:** [123himanshuchamatkar@gmail.com](mailto:123himanshuchamatkar@gmail.com)
-- **Portfolio:** [Visit My Portfolio](https://website-ochre-nine-12.vercel.app/)
+- **Portfolio:** [Visit My Portfolio](https://portfolio-eta-beryl-g3ndlz2r4j.vercel.app/)
 
 ---
 
